@@ -23,12 +23,10 @@ plugins {
 }
 
 repositories {
-    maven { url = "https://maven.theillusivec4.top/" }
-    maven { url = "https://maven.tterrag.com/" }
-    maven { url = "https://modmaven.k-4u.nl"}
-    maven { url = "https://cursemaven.com" }
-    maven { url = "https://maven.blamejared.com" }
     mavenLocal()
+    maven { url = "https://cursemaven.com" }
+    maven { url = "https://maven.theillusivec4.top/" }
+    maven { url = "https://maven.blamejared.com" }
 }
 
 version = "${minecraft_version}-${mod_version}"
