@@ -39,7 +39,7 @@ public class ModTemplateClient {
                 .setEdition(ModTemplate.VERSION_NUMBER).setNameColor(new Color(255, 0, 0)).setVersionColor(new Color(0, 255, 0))
                 .setDescription(Component.translatable("mod_description.mod_template"))
                 .addFluffyVillageLink("https://fluffy-village.dev/pages/eng/creations/mod_template.html")
-                .addGithubLink("https://github.com/MaxBogomol/ModTemplate")
+                .addGitHubLink("https://github.com/MaxBogomol/ModTemplate")
                 .addCurseForgeLink("https://www.curseforge.com/minecraft/mc-mods/mod-template")
                 .addModrinthLink("https://modrinth.com/mod/mod_template")
                 .addDiscordLink("https://discord.fluffy-village.dev/");
